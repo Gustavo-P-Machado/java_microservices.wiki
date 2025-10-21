@@ -4,10 +4,10 @@ As páginas a seguir servem como um guia para melhor entendimento e compreensão
 
 ## Navegação
 
-* [Visão Geral do Projeto](./Visão-Geral.md)
-* [Arquitetura do Sistema](./arquitetura.md)
-* [Funcionalidades do Software](./funcionalidades.md)
-* [Requisitos Não Funcionais](./requisitos-nao-funcionais.md)
-* [APIs e Integrações](./apis-e-integracoes.md)
-* [Guia de Uso](./guia-de-uso.md)
-* [Glossário e Definições](./glossario.md)
+* [Visão Geral do Projeto](./Visão-Geral)
+* [Arquitetura do Sistema](./Arquitetura)
+* [Funcionalidades do Software](./Funcionalidades)
+* [Requisitos Não Funcionais](./Requisitos-Não-Funcionais)
+* [APIs e Integrações](./APIs-e-Integrações)
+* [Guia de Uso](./Guia-de-Uso)
+* [Glossário e Definições](./Glossário)
