@@ -4,7 +4,7 @@ As páginas a seguir servem como um guia para melhor entendimento e compreensão
 
 ## Navegação
 
-* [Visão Geral do Projeto](./visao-geral.md)
+* [Visão Geral do Projeto](./Visão Geral.md)
 * [Arquitetura do Sistema](./arquitetura.md)
 * [Funcionalidades do Software](./funcionalidades.md)
 * [Requisitos Não Funcionais](./requisitos-nao-funcionais.md)
