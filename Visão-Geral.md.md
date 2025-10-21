@@ -10,4 +10,4 @@ O sistema é composto por diversos sistemas independentes que se comunicam para 
 O principal objetivo é criar um sistema modular, escalável e de fácil manutenção para uso em uma aplicação de e-commerce, onde cada serviço é responsável por uma funcionalidade da aplicação
 
 
-[Voltar à página inicial](./Home.md)
+* [voltar à Home](./Home.md)
